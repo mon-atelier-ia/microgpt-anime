@@ -48,3 +48,7 @@ pnpm check        # Full validation: lint + build + tests
 
 Pre-commit: `pnpm exec lint-staged`
 Pre-push: `pnpm check`
+
+## Wiki
+
+Syntheses wiki : `C:\Dev\wiki\topics\ia\` (subdomain microgpt) et `C:\Dev\wiki\entities\microgpt-anime.md`
